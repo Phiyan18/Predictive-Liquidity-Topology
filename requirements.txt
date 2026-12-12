@@ -1,0 +1,12 @@
+polars>=1.0
+pyarrow
+numpy
+numba
+scipy
+scikit-learn
+threadpoolctl
+lightgbm
+gudhi
+statsmodels
+matplotlib
+psutil
