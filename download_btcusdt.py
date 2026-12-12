@@ -26,7 +26,7 @@ from tqdm import tqdm
 
 #BTC spot, perp, quarterly future
 # ----------------------------- config ---------------------------------------
-API_KEY = os.environ.get("CHD_API_KEY", "")
+API_KEY = os.environ.get("CHD_API_KEY", "#Your API Key")
 SYMBOL = "BTCUSDT"
 EXCHANGE = chd.exchanges.BINANCE_SPOT
 END_DATE = date(2026, 8, 22)                    # fixed so resuming is deterministic
