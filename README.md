@@ -1,4 +1,3 @@
-# START HERE: `python run_all.py`
 # BTCUSDT liquidity topology
 
 **Does the shape of an order book help predict a large price move one second ahead?**
@@ -7,7 +6,7 @@ This repository studies Binance BTCUSDT spot and USDT-margined perpetual futures
 
 **Spot showed the most consistent improvement.** Adding persistence features increased mean daily AUC by **0.002122**, with gains on **11 of 12** validation days. The futures result depended heavily on August 15. For the spot–futures basis, the inference changed with the choice of confidence interval.
 
-[Findings](#research-findings) · [Architecture](#architecture) · [Study design](#study-design) · [Run the study](#run-the-study) · [Outputs](#outputs-and-reproducibility)
+[Findings](#research-findings) · [Architecture](#architecture) · [Study design](#study-design) 
 
 ## Research findings
 
